@@ -4,7 +4,7 @@
 
 I build systems that see and react in real time — detection and pose-estimation pipelines, on-device inference on Jetson and RK3588 hardware, and the backend services that make the output useful. Lately I have been working on voice AI for emergency response: getting help to someone who cannot call for it themselves.
 
-Before that, nine computer-vision systems delivered to institutional clients — driver-drowsiness monitoring, fall detection in a rehabilitation ward, container inspection with a robot dog, and city-scale satellite analysis. Those are described below; the code stays with the clients.
+Before that, nine computer-vision systems built for institutional clients — driver-drowsiness monitoring, fall detection in a rehabilitation ward, container inspection with a robot dog, and city-scale satellite analysis. They are described below; the code and data stay with the clients.
 
 ---
 
@@ -23,7 +23,7 @@ Before that, nine computer-vision systems delivered to institutional clients —
 
 ## Selected institutional work
 
-Production systems built for institutional and commercial clients. The source code and data are withheld under the agreements these were delivered under — I am happy to walk through architecture, models, and results in a conversation.
+Designed and built as part of institutional projects; the source code and data stay with the client. I am happy to walk through architecture, models, and results in a conversation.
 
 | Project | Scope | Domain |
 |---|---|---|
