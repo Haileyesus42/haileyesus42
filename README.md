@@ -4,6 +4,8 @@
 
 I build systems that see and react in real time — detection and pose-estimation pipelines, on-device inference on Jetson and RK3588 hardware, and the backend services that make the output useful. Lately I have been working on voice AI for emergency response: getting help to someone who cannot call for it themselves.
 
+Before that, nine computer-vision systems delivered to institutional clients — driver-drowsiness monitoring, fall detection in a rehabilitation ward, container inspection with a robot dog, and city-scale satellite analysis. Those are described below; the code stays with the clients.
+
 ---
 
 ## Featured projects
@@ -16,6 +18,24 @@ I build systems that see and react in real time — detection and pose-estimatio
 | **[land_map](https://github.com/Haileyesus42/land_map)** | Property-observation platform that tracks how buildings change over time, combining satellite change detection, field surveys, and permit records into one event log. | React · TypeScript · Express · SQLite · Leaflet |
 | **[emergency_agent](https://github.com/Haileyesus42/emergency_agent)** | The original travel-safety prototype: SOS from web or Flutter, emergency briefing assembled from profile and trip data, voice and WhatsApp delivery. | FastAPI · Flutter · Twilio · VAPI |
 | **[Farm_runPod](https://github.com/Haileyesus42/Farm_runPod)** | Containerised YOLOv8-pose streaming service for farm cameras — annotated MJPEG preview plus single-image inference, sized for a RunPod GPU pod. | Python · FastAPI · YOLOv8 · OpenCV · Docker |
+
+---
+
+## Selected institutional work
+
+Production systems built for institutional and commercial clients. The source code and data are withheld under the agreements these were delivered under — I am happy to walk through architecture, models, and results in a conversation.
+
+| Project | Scope | Domain |
+|---|---|---|
+| **ADASONE — drowsiness monitoring** | In-cabin camera pipeline that detects driver fatigue and alerts in real time | Automotive safety |
+| **Fall detection & staff monitoring — Jaguriti Rehab Facility** | Detects patient falls and monitors staff response across a rehabilitation ward | Healthcare |
+| **Freight container inspection with a robot dog** | Quadruped-mounted vision for real-time container inspection in a yard | Logistics |
+| **Game-stat extraction — Call of Duty** | Pulls live match statistics out of gameplay video as it is played | Media analytics |
+| **Red-light violation detection** | Flags vehicles crossing on red from intersection camera feeds | Traffic enforcement |
+| **Solar-panel counting — SkyFi imagery, Durban** | Detects and counts rooftop PV installations city-wide from satellite imagery | Remote sensing |
+| **New-building & construction detection** | Change detection over satellite time series to surface new structures | Cadastral monitoring |
+| **Vision-based crop mapping — Sentinel** | Field delineation and crop classification from Sentinel-1/2 imagery | Agriculture |
+| **Power-distribution GIS mapping** | Extracts poles and lines from imagery into a geographic network model | Utilities |
 
 ---
 
