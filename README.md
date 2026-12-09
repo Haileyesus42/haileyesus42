@@ -12,7 +12,7 @@ Before that, nine computer-vision systems built for institutional clients — dr
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[electrical-distribution-fault-detection](https://github.com/Haileyesus42/electrical-distribution-fault-detection)** | Fault detection and localisation across an electrical distribution network, aimed at shortening outage response. | Python |
+| **[electrical-distribution-fault-detection](https://github.com/Haileyesus42/electrical-distribution-fault-detection)** | Fault detection and localisation across an electrical distribution network, aimed at shortening outage response. | Power distribution |
 | **[bdu_gate_security](https://github.com/Haileyesus42/bdu_gate_security)** | Gate verification system for student laptops. Gatekeepers scan an ID and a serial number; checks work offline and sync when connectivity returns. | Expo · React Native · FastAPI · SQLAlchemy · PaddleOCR-VL |
 | **[crop_map](https://github.com/Haileyesus42/crop_map)** | Field-level crop monitoring for a pilot woreda in Amhara: event-sourced, bitemporal, with per-field NDVI/NDMI time series and a rule-based anomaly engine. | React · TypeScript · Express · SQLite · Leaflet · Google Earth Engine |
 | **[land_map](https://github.com/Haileyesus42/land_map)** | Property-observation platform that tracks how buildings change over time, combining satellite change detection, field surveys, and permit records into one event log. | React · TypeScript · Express · SQLite · Leaflet |
