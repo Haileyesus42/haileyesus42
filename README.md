@@ -2,7 +2,7 @@
 
 **Computer vision and real-time AI engineer · Addis Ababa, Ethiopia**
 
-I build systems that see and react in real time — detection and pose-estimation pipelines, on-device inference on Jetson and RK3588 hardware, and the backend services that make the output useful. Lately I have been working on voice AI for emergency response: getting help to someone who cannot call for it themselves.
+I build systems that see and react in real time — detection and pose-estimation pipelines, on-device inference on Jetson and RK3588 hardware, and the backend services that make the output useful. Lately that has included a 3D city model of Bahir Dar, a Fidel keyboard for Amharic input, and verified payments for kiosks.
 
 Before that, nine computer-vision systems built for institutional clients — driver-drowsiness monitoring, fall detection in a rehabilitation ward, container inspection with a robot dog, and city-scale satellite analysis. They are described below; the code and data stay with the clients.
 
@@ -12,14 +12,16 @@ Before that, nine computer-vision systems built for institutional clients — dr
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[bahir-dar-3d](https://haileyesus42.github.io/bahir-dar-3d/)** | LOD1 3D city model of Bahir Dar: 11,410 footprints from OpenStreetMap and Microsoft, extruded onto Copernicus terrain, rendered in Three.js and exported as 3D Tiles for Cesium. | Python · Three.js · OpenStreetMap · GIS |
-| **[electrical-distribution-fault-detection](https://github.com/Haileyesus42/electrical-distribution-fault-detection)** | Fault detection and localisation across an electrical distribution network, aimed at shortening outage response. | Power distribution |
-| **[bdu_gate_security](https://github.com/Haileyesus42/bdu_gate_security)** | Gate verification system for student laptops. Gatekeepers scan an ID and a serial number; checks work offline and sync when connectivity returns. | Expo · React Native · FastAPI · SQLAlchemy · PaddleOCR-VL |
-| **[crop_map](https://github.com/Haileyesus42/crop_map)** | Field-level crop monitoring for a pilot woreda in Amhara: event-sourced, bitemporal, with per-field NDVI/NDMI time series and a rule-based anomaly engine. | React · TypeScript · Express · SQLite · Leaflet · Google Earth Engine |
-| **[land_map](https://github.com/Haileyesus42/land_map)** | Property-observation platform that tracks how buildings change over time, combining satellite change detection, field surveys, and permit records into one event log. | React · TypeScript · Express · SQLite · Leaflet |
-| **[emergency_agent](https://github.com/Haileyesus42/emergency_agent)** | The original travel-safety prototype: SOS from web or Flutter, emergency briefing assembled from profile and trip data, voice and WhatsApp delivery. | FastAPI · Flutter · Twilio · VAPI |
-| **[Farm_runPod](https://github.com/Haileyesus42/Farm_runPod)** | Containerised YOLOv8-pose streaming service for farm cameras — annotated MJPEG preview plus single-image inference, sized for a RunPod GPU pod. | Python · FastAPI · YOLOv8 · OpenCV · Docker |
-| **[6D-Pose-estimation-using-Arcu-Markers](https://github.com/Haileyesus42/6D-Pose-estimation-using-Arcu-Markers)** | Real-time 6-DoF pose estimation of ArUco markers with OpenCV: position, distance, and roll/pitch/yaw overlaid on the live feed. | Python · OpenCV · ArUco |
+| **[bahir-dar-3d](https://haileyesus42.github.io/bahir-dar-3d/)** | 3D city model of Bahir Dar: 94,406 footprints on Copernicus terrain, dusk lighting, window-lit facades, live traffic, place labels and a cinema fly-through. Live demo + 3D Tiles export. | Python · Three.js · OpenStreetMap · 3D Tiles |
+| **[3D-keyboard](https://github.com/Haileyesus42/3D-keyboard)** | Fidel Keyboard — a free, offline Android keyboard that turns Latin typing into Ge'ez script. No server, no API key, no internet permission. | React Native · Expo · Kotlin · Android IME |
+| **[confirm-cherry](https://github.com/Haileyesus42/confirm-cherry)** | Kiosk Pay — verified payments for Ethiopian kiosks, bakeries and small shops: cashier QR, owner reports, Amharic-first, tamper-proof records. | JavaScript · payments · audit log |
+| **[traffic-intelligence-service](https://github.com/Haileyesus42/traffic-intelligence-service)** | Bahir Dar traffic intelligence and enforcement backend: camera registry, PostgreSQL, encrypted RTSP credentials, detection pipeline. | Python · FastAPI · PostgreSQL |
+| **[livekit_emergency_agent](https://github.com/Haileyesus42/livekit_emergency_agent)** | Outbound emergency-call pipeline: voice agent dispatch, retry across contacts, answering-machine detection, SMS fallback, audit trail. | Node · Python · LiveKit · Telnyx |
+| **[emergency-microservice](https://github.com/Haileyesus42/emergency-microservice)** | Safety-critical SOS intake and durable orchestration, separate from the rest of the platform. | Python · FastAPI · PostgreSQL |
+| **[bdu_gate_security](https://github.com/Haileyesus42/bdu_gate_security)** | Offline-first gate verification for student laptops; checks run locally and sync when connectivity returns. | Expo · React Native · FastAPI · PaddleOCR-VL |
+| **[crop_map](https://github.com/Haileyesus42/crop_map)** | Field-level crop monitoring for a pilot woreda in Amhara: event-sourced NDVI/NDMI series with an anomaly engine. | React · TypeScript · Express · Google Earth Engine |
+| **[count-things-ai](https://github.com/Haileyesus42/count-things-ai)** | CountAI — an AI photo-counting app for workers in Ethiopia, English and Amharic. | Android · Kotlin |
+| **[6D-Pose-estimation-using-Arcu-Markers](https://github.com/Haileyesus42/6D-Pose-estimation-using-Arcu-Markers)** | Real-time 6-DoF pose of ArUco markers: position, distance and roll/pitch/yaw overlaid on the live feed. | Python · OpenCV · ArUco |
 
 ---
 
@@ -49,7 +51,7 @@ Designed and built as part of institutional projects; the source code and data s
 
 **Backend** — Python/FastAPI, Node/Express, TypeScript, PostgreSQL, Redis, SQLite
 
-**Mobile & web** — React Native (Expo), Flutter, React
+**Mobile & web** — React Native (Expo), Android (Kotlin), Flutter, React
 
 ---
 
@@ -67,4 +69,6 @@ Designed and built as part of institutional projects; the source code and data s
 - Email: [haileyesusmengistu42@gmail.com](mailto:haileyesusmengistu42@gmail.com)
 - GitHub: [@Haileyesus42](https://github.com/Haileyesus42)
 
-Open to collaboration on computer vision, edge inference, and real-time systems.
+Portfolio: https://haileyesus42.github.io
+
+Open to collaboration on computer vision, edge inference, and tools for Ethiopian users.
